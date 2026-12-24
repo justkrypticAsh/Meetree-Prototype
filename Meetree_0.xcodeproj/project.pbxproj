@@ -1,0 +1,781 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		036A044533576B28F46FAD8F /* SpeechBriefPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 924A549941CFD47F57CAE67C /* SpeechBriefPlayerView.swift */; };
+		076B436C1665BCCF83762EC6 /* IssueTrackerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A74DB84185A61D65F6AB4A2 /* IssueTrackerService.swift */; };
+		0AE878D7F248A76F13B8BE51 /* AudioRecorderService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52856469CB55E0EB3718F284 /* AudioRecorderService.swift */; };
+		0BBA654CF15C272BE4EB0FA7 /* EaseHaptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB16F1F71E7C65D5BB1F5195 /* EaseHaptics.swift */; };
+		0D2BDB079CB074773422681E /* AvatarStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B7D8525B0F9B34122C59170 /* AvatarStack.swift */; };
+		0DCDDFB4D23EEE815F0A30DE /* EaseButtonStyles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A906636AB7D61AB9101E55A /* EaseButtonStyles.swift */; };
+		13B07C9A0C5145730F07EB3E /* PDFExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09ED9B051FEC59006264906F /* PDFExportService.swift */; };
+		18DBD02D8C624CD2E7442332 /* EventKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9888D6B2565C8695F5C2524 /* EventKitService.swift */; };
+		1C99B88F7627A8EA12FB2AE6 /* AudioSnippetSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40194A7160CDB0E4F963C977 /* AudioSnippetSheetView.swift */; };
+		245DA9FAD83A44E0FF14F142 /* Meetree_0WidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 642B2F9A19E95F4D068D61B3 /* Meetree_0WidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		279D4BE7AB128C1D84624935 /* Meetree_0Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE02458B980D25E3EBDB380C /* Meetree_0Tests.swift */; };
+		28AE3B4B0E3A26B35370764C /* IconTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25520E2F9E3CF602D3ED319C /* IconTile.swift */; };
+		2E4FE75A5C726DB6430D60BF /* EaseRecordingAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26FF3B2E73E29CD55AFC7F95 /* EaseRecordingAttributes.swift */; };
+		336E9F0233DD0E1000EFB0D5 /* ConsentAndRecordingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E84A68F0162E036457E37AB8 /* ConsentAndRecordingViews.swift */; };
+		3F207FC457DC0BF21B09485C /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EECFFE7BF1B18C13073C548F /* ChatView.swift */; };
+		3FCCC5FB2C542B1E7E664298 /* EaseCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7752B5140D3525ECF679887 /* EaseCard.swift */; };
+		4017BBFF3269AC2003A0CB50 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0772C7405838C93B94C8F0A1 /* Services.swift */; };
+		4A70321725DDB1F1AA8B2158 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 257475F451EEBAA2FF9B25B9 /* Assets.xcassets */; };
+		4BEBB273870344DD9AC61B22 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 691315D864460CED5BECE662 /* ProfileView.swift */; };
+		4E52DEFC25AE12230A1D34BA /* MyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C8502435D00239F55D38CE1 /* MyApp.swift */; };
+		5AF97B5B6DC2AD3806FB0BF3 /* MeetingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9950795F6CBCFC05D0687DBE /* MeetingsView.swift */; };
+		5BC7D3906AD5C974C4152E70 /* SharedLinksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFDE4D6873A430136385625F /* SharedLinksView.swift */; };
+		617B459817A961F1AF3C960A /* EaseWidgetExtensionBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15FCE92086E3DF7BC9D2E161 /* EaseWidgetExtensionBundle.swift */; };
+		62F62CD6F230340C5F408EBD /* EaseRecordingAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26FF3B2E73E29CD55AFC7F95 /* EaseRecordingAttributes.swift */; };
+		6C172FF653A3F0209A9A069F /* SpeakerLabellingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00C326FEEDAD7AEDB6097DD /* SpeakerLabellingSheet.swift */; };
+		79AB9D9B68E8D3BC9D500D6B /* MeetreeMascotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB98BB2851FD0CBCEE575986 /* MeetreeMascotView.swift */; };
+		7B215A93117754F5AD01CF5F /* GroupOverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E65F2FB882C2B9C6D2FB6C0 /* GroupOverviewView.swift */; };
+		8190B0DA316952481F907384 /* SecurityServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A9F48D836F24E3546A8FE00 /* SecurityServices.swift */; };
+		849A2133C41F0796D4ADA4AF /* UpNextCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 070729F7836794C4789D2281 /* UpNextCardView.swift */; };
+		8C2E6F429EEA2471998B3D73 /* CardStack.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0A80992656CD23978AD9E6E /* CardStack.swift */; };
+		8CC9DE1FD12B6C8D161957BA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13F2FAE0BF3A7FB1585E87B6 /* ContentView.swift */; };
+		8F06A6FF8774CF87387A65D2 /* AskBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3590B9C14E038725C0E30172 /* AskBarView.swift */; };
+		924DE7B9BC9DFC2DD7CD1EC8 /* BackgroundJobCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8200B29E9FD2AC2DCF285FD2 /* BackgroundJobCoordinator.swift */; };
+		9677D2804587B9D2252C51C3 /* MeetingMoMView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80C9B98B69769E58110A8534 /* MeetingMoMView.swift */; };
+		9966B181F4C7B20B8CD67B44 /* ActionItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EAC44B5E2A0EA65C34601FF /* ActionItemsView.swift */; };
+		A1563564D8C7231E2ED954A0 /* WatchRemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE46273D210B3B14CCC770E0 /* WatchRemoteView.swift */; };
+		A3A6C72CA21D62903F3F25B8 /* OnDeviceSpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EB6DA08FF612205247088A5 /* OnDeviceSpeechService.swift */; };
+		A71EC0ABF5810F23B5AC1174 /* LiveActivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 992CC9247158461AC24E19C3 /* LiveActivityManager.swift */; };
+		B6D4C980849905A56743EF35 /* Tokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1090566BD47BA53A62E8A5 /* Tokens.swift */; };
+		BAC243648273F7632C1942DE /* NewMeetingSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E37CAE114FAC83A97BF6660B /* NewMeetingSheet.swift */; };
+		BCD0423643E893DBA278F99B /* AttachmentAndOCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E100C0DB83846809C748388 /* AttachmentAndOCRService.swift */; };
+		BFD1CBE30CE3BD09E423F9F8 /* MeetingStoreActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 624F830658E8CF3A2A310F4C /* MeetingStoreActions.swift */; };
+		C1761A5A88C387AAD3FC942E /* EaseAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77FEACC1B3DFA98D5432AB0 /* EaseAppIntents.swift */; };
+		C33C9B45D67EE1EF3BAF652A /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF2F4B312C92DE6E73CD57F8 /* CalendarView.swift */; };
+		C5728FB9064D62E68483FD09 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54DFCADCB7581B95CA7DB68 /* Models.swift */; };
+		C5C9D07949DC3DFBB3F4089D /* MeetingNotesAttachmentsSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514810AADFD2E7EB796F1CCB /* MeetingNotesAttachmentsSection.swift */; };
+		C748E95E4392A5349ABC0B41 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0CFE707351A14470B2F5D34 /* OnboardingView.swift */; };
+		CD064AADD37CB748367205EA /* Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF5C24501A59A3FA19590F8B /* Colors.swift */; };
+		CF879FCA90130E50CDAF46AA /* AmbientCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBAB3DD133A60F426897F0C7 /* AmbientCanvas.swift */; };
+		D8F32CD7213ECEF3CEEF5E1F /* ThreadDeckCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FDF569F5C0284D66629AE6D /* ThreadDeckCardView.swift */; };
+		DB190D2AEEF627611FEA44D3 /* DebugEvalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E95E335E7C4042CED5E6BD79 /* DebugEvalView.swift */; };
+		E453AF9A80C172441DFC9117 /* ShareSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB74C65705E6F876EBA8013C /* ShareSheetView.swift */; };
+		E481CBD69FF1CD609C28B0A7 /* StatusChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C1E18AE50427C62B1029245 /* StatusChip.swift */; };
+		E6EBCD062E44B3F7AE5D1514 /* LaunchSplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65555B6F32DD250C2135F345 /* LaunchSplashView.swift */; };
+		EFE52A39E1FAAE9B341C6B10 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4559296D1CC238020012047D /* SettingsView.swift */; };
+		F0A4DEF78BF19C5F6A0112D1 /* SectionLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 807A6AC98C6DB5418BBB4086 /* SectionLabel.swift */; };
+		F4E034BB1780F774E4EF614D /* MemoryCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5270B42726E334A4382BBFD0 /* MemoryCoordinator.swift */; };
+		F6123CA24D5EDC13702C237D /* DeskView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D90D0E504D2A390BA0876C5 /* DeskView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		938167EDAD631CC4D7D78933 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C645DD03F4E6033612DE5C92 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 90ADFCE804400524FA886647;
+			remoteInfo = Meetree_0WidgetExtension;
+		};
+		BDF6303EB05216E89F944A90 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C645DD03F4E6033612DE5C92 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0C9A5D3B6401036DCB17A512;
+			remoteInfo = Meetree_0;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		55A3F2B5A73D52F034BDBA2B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				245DA9FAD83A44E0FF14F142 /* Meetree_0WidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		070729F7836794C4789D2281 /* UpNextCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpNextCardView.swift; sourceTree = "<group>"; };
+		0772C7405838C93B94C8F0A1 /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		09ED9B051FEC59006264906F /* PDFExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFExportService.swift; sourceTree = "<group>"; };
+		0C1E18AE50427C62B1029245 /* StatusChip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusChip.swift; sourceTree = "<group>"; };
+		0E65F2FB882C2B9C6D2FB6C0 /* GroupOverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupOverviewView.swift; sourceTree = "<group>"; };
+		0EAC44B5E2A0EA65C34601FF /* ActionItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActionItemsView.swift; sourceTree = "<group>"; };
+		0EB6DA08FF612205247088A5 /* OnDeviceSpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceSpeechService.swift; sourceTree = "<group>"; };
+		13F2FAE0BF3A7FB1585E87B6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		15FCE92086E3DF7BC9D2E161 /* EaseWidgetExtensionBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EaseWidgetExtensionBundle.swift; sourceTree = "<group>"; };
+		1A74DB84185A61D65F6AB4A2 /* IssueTrackerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IssueTrackerService.swift; sourceTree = "<group>"; };
+		25520E2F9E3CF602D3ED319C /* IconTile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IconTile.swift; sourceTree = "<group>"; };
+		257475F451EEBAA2FF9B25B9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		26FF3B2E73E29CD55AFC7F95 /* EaseRecordingAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EaseRecordingAttributes.swift; sourceTree = "<group>"; };
+		3590B9C14E038725C0E30172 /* AskBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskBarView.swift; sourceTree = "<group>"; };
+		3A906636AB7D61AB9101E55A /* EaseButtonStyles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EaseButtonStyles.swift; sourceTree = "<group>"; };
+		3D90D0E504D2A390BA0876C5 /* DeskView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskView.swift; sourceTree = "<group>"; };
+		40194A7160CDB0E4F963C977 /* AudioSnippetSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSnippetSheetView.swift; sourceTree = "<group>"; };
+		4559296D1CC238020012047D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		514810AADFD2E7EB796F1CCB /* MeetingNotesAttachmentsSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingNotesAttachmentsSection.swift; sourceTree = "<group>"; };
+		5270B42726E334A4382BBFD0 /* MemoryCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryCoordinator.swift; sourceTree = "<group>"; };
+		52856469CB55E0EB3718F284 /* AudioRecorderService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioRecorderService.swift; sourceTree = "<group>"; };
+		624F830658E8CF3A2A310F4C /* MeetingStoreActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingStoreActions.swift; sourceTree = "<group>"; };
+		642B2F9A19E95F4D068D61B3 /* Meetree_0WidgetExtension.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = Meetree_0WidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		65555B6F32DD250C2135F345 /* LaunchSplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchSplashView.swift; sourceTree = "<group>"; };
+		691315D864460CED5BECE662 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		6A9F48D836F24E3546A8FE00 /* SecurityServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityServices.swift; sourceTree = "<group>"; };
+		6E1090566BD47BA53A62E8A5 /* Tokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tokens.swift; sourceTree = "<group>"; };
+		6FDF569F5C0284D66629AE6D /* ThreadDeckCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThreadDeckCardView.swift; sourceTree = "<group>"; };
+		807A6AC98C6DB5418BBB4086 /* SectionLabel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SectionLabel.swift; sourceTree = "<group>"; };
+		80C9B98B69769E58110A8534 /* MeetingMoMView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingMoMView.swift; sourceTree = "<group>"; };
+		8143A83622835AAA1DCAACD5 /* Meetree_0Tests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = Meetree_0Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8200B29E9FD2AC2DCF285FD2 /* BackgroundJobCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundJobCoordinator.swift; sourceTree = "<group>"; };
+		8B7D8525B0F9B34122C59170 /* AvatarStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AvatarStack.swift; sourceTree = "<group>"; };
+		8C8502435D00239F55D38CE1 /* MyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyApp.swift; sourceTree = "<group>"; };
+		924A549941CFD47F57CAE67C /* SpeechBriefPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechBriefPlayerView.swift; sourceTree = "<group>"; };
+		992CC9247158461AC24E19C3 /* LiveActivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityManager.swift; sourceTree = "<group>"; };
+		9950795F6CBCFC05D0687DBE /* MeetingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingsView.swift; sourceTree = "<group>"; };
+		9E100C0DB83846809C748388 /* AttachmentAndOCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentAndOCRService.swift; sourceTree = "<group>"; };
+		AB16F1F71E7C65D5BB1F5195 /* EaseHaptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EaseHaptics.swift; sourceTree = "<group>"; };
+		AE46273D210B3B14CCC770E0 /* WatchRemoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRemoteView.swift; sourceTree = "<group>"; };
+		B0A80992656CD23978AD9E6E /* CardStack.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardStack.swift; sourceTree = "<group>"; };
+		C00C326FEEDAD7AEDB6097DD /* SpeakerLabellingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakerLabellingSheet.swift; sourceTree = "<group>"; };
+		C77FEACC1B3DFA98D5432AB0 /* EaseAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EaseAppIntents.swift; sourceTree = "<group>"; };
+		CF2F4B312C92DE6E73CD57F8 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		D54DFCADCB7581B95CA7DB68 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		D7752B5140D3525ECF679887 /* EaseCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EaseCard.swift; sourceTree = "<group>"; };
+		D9888D6B2565C8695F5C2524 /* EventKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventKitService.swift; sourceTree = "<group>"; };
+		DB98BB2851FD0CBCEE575986 /* MeetreeMascotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetreeMascotView.swift; sourceTree = "<group>"; };
+		DF5C24501A59A3FA19590F8B /* Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Colors.swift; sourceTree = "<group>"; };
+		E0CFE707351A14470B2F5D34 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		E37CAE114FAC83A97BF6660B /* NewMeetingSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewMeetingSheet.swift; sourceTree = "<group>"; };
+		E84A68F0162E036457E37AB8 /* ConsentAndRecordingViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsentAndRecordingViews.swift; sourceTree = "<group>"; };
+		E95E335E7C4042CED5E6BD79 /* DebugEvalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugEvalView.swift; sourceTree = "<group>"; };
+		EECFFE7BF1B18C13073C548F /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		F136694121E82403A96D1B15 /* Meetree_0.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Meetree_0.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB74C65705E6F876EBA8013C /* ShareSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheetView.swift; sourceTree = "<group>"; };
+		FBAB3DD133A60F426897F0C7 /* AmbientCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmbientCanvas.swift; sourceTree = "<group>"; };
+		FE02458B980D25E3EBDB380C /* Meetree_0Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meetree_0Tests.swift; sourceTree = "<group>"; };
+		FFDE4D6873A430136385625F /* SharedLinksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedLinksView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		3E56A401299D3D2FBB83F61B /* EaseShared */ = {
+			isa = PBXGroup;
+			children = (
+				26FF3B2E73E29CD55AFC7F95 /* EaseRecordingAttributes.swift */,
+			);
+			path = EaseShared;
+			sourceTree = "<group>";
+		};
+		414C52D0AF6796380529E03B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F136694121E82403A96D1B15 /* Meetree_0.app */,
+				8143A83622835AAA1DCAACD5 /* Meetree_0Tests.xctest */,
+				642B2F9A19E95F4D068D61B3 /* Meetree_0WidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		670990B1B9C11B700FB64FF1 = {
+			isa = PBXGroup;
+			children = (
+				3E56A401299D3D2FBB83F61B /* EaseShared */,
+				791BA6337E993BE3A5D553E9 /* EaseWidgetExtension */,
+				E5B69082CE4119926D1099DE /* Meetree_0 */,
+				6D48CECDABFADFA19E68ECBC /* Meetree_0Tests */,
+				414C52D0AF6796380529E03B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6D48CECDABFADFA19E68ECBC /* Meetree_0Tests */ = {
+			isa = PBXGroup;
+			children = (
+				FE02458B980D25E3EBDB380C /* Meetree_0Tests.swift */,
+			);
+			path = Meetree_0Tests;
+			sourceTree = "<group>";
+		};
+		791BA6337E993BE3A5D553E9 /* EaseWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				15FCE92086E3DF7BC9D2E161 /* EaseWidgetExtensionBundle.swift */,
+			);
+			path = EaseWidgetExtension;
+			sourceTree = "<group>";
+		};
+		943CB8D9FF0BEF25FC9E9BA0 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				FBAB3DD133A60F426897F0C7 /* AmbientCanvas.swift */,
+				3590B9C14E038725C0E30172 /* AskBarView.swift */,
+				8B7D8525B0F9B34122C59170 /* AvatarStack.swift */,
+				B0A80992656CD23978AD9E6E /* CardStack.swift */,
+				DF5C24501A59A3FA19590F8B /* Colors.swift */,
+				3A906636AB7D61AB9101E55A /* EaseButtonStyles.swift */,
+				D7752B5140D3525ECF679887 /* EaseCard.swift */,
+				AB16F1F71E7C65D5BB1F5195 /* EaseHaptics.swift */,
+				25520E2F9E3CF602D3ED319C /* IconTile.swift */,
+				65555B6F32DD250C2135F345 /* LaunchSplashView.swift */,
+				DB98BB2851FD0CBCEE575986 /* MeetreeMascotView.swift */,
+				807A6AC98C6DB5418BBB4086 /* SectionLabel.swift */,
+				0C1E18AE50427C62B1029245 /* StatusChip.swift */,
+				6FDF569F5C0284D66629AE6D /* ThreadDeckCardView.swift */,
+				6E1090566BD47BA53A62E8A5 /* Tokens.swift */,
+				070729F7836794C4789D2281 /* UpNextCardView.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		E5B69082CE4119926D1099DE /* Meetree_0 */ = {
+			isa = PBXGroup;
+			children = (
+				0EAC44B5E2A0EA65C34601FF /* ActionItemsView.swift */,
+				257475F451EEBAA2FF9B25B9 /* Assets.xcassets */,
+				9E100C0DB83846809C748388 /* AttachmentAndOCRService.swift */,
+				52856469CB55E0EB3718F284 /* AudioRecorderService.swift */,
+				40194A7160CDB0E4F963C977 /* AudioSnippetSheetView.swift */,
+				8200B29E9FD2AC2DCF285FD2 /* BackgroundJobCoordinator.swift */,
+				CF2F4B312C92DE6E73CD57F8 /* CalendarView.swift */,
+				EECFFE7BF1B18C13073C548F /* ChatView.swift */,
+				E84A68F0162E036457E37AB8 /* ConsentAndRecordingViews.swift */,
+				13F2FAE0BF3A7FB1585E87B6 /* ContentView.swift */,
+				E95E335E7C4042CED5E6BD79 /* DebugEvalView.swift */,
+				3D90D0E504D2A390BA0876C5 /* DeskView.swift */,
+				C77FEACC1B3DFA98D5432AB0 /* EaseAppIntents.swift */,
+				D9888D6B2565C8695F5C2524 /* EventKitService.swift */,
+				0E65F2FB882C2B9C6D2FB6C0 /* GroupOverviewView.swift */,
+				1A74DB84185A61D65F6AB4A2 /* IssueTrackerService.swift */,
+				992CC9247158461AC24E19C3 /* LiveActivityManager.swift */,
+				80C9B98B69769E58110A8534 /* MeetingMoMView.swift */,
+				514810AADFD2E7EB796F1CCB /* MeetingNotesAttachmentsSection.swift */,
+				624F830658E8CF3A2A310F4C /* MeetingStoreActions.swift */,
+				9950795F6CBCFC05D0687DBE /* MeetingsView.swift */,
+				5270B42726E334A4382BBFD0 /* MemoryCoordinator.swift */,
+				D54DFCADCB7581B95CA7DB68 /* Models.swift */,
+				8C8502435D00239F55D38CE1 /* MyApp.swift */,
+				E37CAE114FAC83A97BF6660B /* NewMeetingSheet.swift */,
+				E0CFE707351A14470B2F5D34 /* OnboardingView.swift */,
+				0EB6DA08FF612205247088A5 /* OnDeviceSpeechService.swift */,
+				09ED9B051FEC59006264906F /* PDFExportService.swift */,
+				691315D864460CED5BECE662 /* ProfileView.swift */,
+				6A9F48D836F24E3546A8FE00 /* SecurityServices.swift */,
+				0772C7405838C93B94C8F0A1 /* Services.swift */,
+				4559296D1CC238020012047D /* SettingsView.swift */,
+				FFDE4D6873A430136385625F /* SharedLinksView.swift */,
+				FB74C65705E6F876EBA8013C /* ShareSheetView.swift */,
+				C00C326FEEDAD7AEDB6097DD /* SpeakerLabellingSheet.swift */,
+				924A549941CFD47F57CAE67C /* SpeechBriefPlayerView.swift */,
+				AE46273D210B3B14CCC770E0 /* WatchRemoteView.swift */,
+				943CB8D9FF0BEF25FC9E9BA0 /* DesignSystem */,
+			);
+			path = Meetree_0;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0C9A5D3B6401036DCB17A512 /* Meetree_0 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D8A2AF00F1C519CC8EA8B26 /* Build configuration list for PBXNativeTarget "Meetree_0" */;
+			buildPhases = (
+				4919B90C5CBFF302AD50AFCA /* Sources */,
+				C6E97AE904DE31D88E0DC0DD /* Resources */,
+				55A3F2B5A73D52F034BDBA2B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C44BB3E37613DAEC70F4388B /* PBXTargetDependency */,
+			);
+			name = Meetree_0;
+			packageProductDependencies = (
+			);
+			productName = Meetree_0;
+			productReference = F136694121E82403A96D1B15 /* Meetree_0.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6AF15F608C08FD7F61443EC2 /* Meetree_0Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A9FCC3D57FDFE1278CCD4106 /* Build configuration list for PBXNativeTarget "Meetree_0Tests" */;
+			buildPhases = (
+				A3BF7F9BAA2815DFE7126D9D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5C4E71A81940ABBC140A3FF7 /* PBXTargetDependency */,
+			);
+			name = Meetree_0Tests;
+			packageProductDependencies = (
+			);
+			productName = Meetree_0Tests;
+			productReference = 8143A83622835AAA1DCAACD5 /* Meetree_0Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		90ADFCE804400524FA886647 /* Meetree_0WidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9736E568B9E750FFF099E3D2 /* Build configuration list for PBXNativeTarget "Meetree_0WidgetExtension" */;
+			buildPhases = (
+				FCC9BBB6C14EB42E1FF41A30 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Meetree_0WidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = Meetree_0WidgetExtension;
+			productReference = 642B2F9A19E95F4D068D61B3 /* Meetree_0WidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C645DD03F4E6033612DE5C92 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0C9A5D3B6401036DCB17A512 = {
+						DevelopmentTeam = DZ2RLD3VL4;
+						ProvisioningStyle = Automatic;
+					};
+					6AF15F608C08FD7F61443EC2 = {
+						DevelopmentTeam = DZ2RLD3VL4;
+						ProvisioningStyle = Automatic;
+					};
+					90ADFCE804400524FA886647 = {
+						DevelopmentTeam = DZ2RLD3VL4;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 10AFE5A8EC16F0864FD3D1F3 /* Build configuration list for PBXProject "Meetree_0" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 670990B1B9C11B700FB64FF1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 414C52D0AF6796380529E03B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0C9A5D3B6401036DCB17A512 /* Meetree_0 */,
+				90ADFCE804400524FA886647 /* Meetree_0WidgetExtension */,
+				6AF15F608C08FD7F61443EC2 /* Meetree_0Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C6E97AE904DE31D88E0DC0DD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A70321725DDB1F1AA8B2158 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4919B90C5CBFF302AD50AFCA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9966B181F4C7B20B8CD67B44 /* ActionItemsView.swift in Sources */,
+				CF879FCA90130E50CDAF46AA /* AmbientCanvas.swift in Sources */,
+				8F06A6FF8774CF87387A65D2 /* AskBarView.swift in Sources */,
+				BCD0423643E893DBA278F99B /* AttachmentAndOCRService.swift in Sources */,
+				0AE878D7F248A76F13B8BE51 /* AudioRecorderService.swift in Sources */,
+				1C99B88F7627A8EA12FB2AE6 /* AudioSnippetSheetView.swift in Sources */,
+				0D2BDB079CB074773422681E /* AvatarStack.swift in Sources */,
+				924DE7B9BC9DFC2DD7CD1EC8 /* BackgroundJobCoordinator.swift in Sources */,
+				C33C9B45D67EE1EF3BAF652A /* CalendarView.swift in Sources */,
+				8C2E6F429EEA2471998B3D73 /* CardStack.swift in Sources */,
+				3F207FC457DC0BF21B09485C /* ChatView.swift in Sources */,
+				CD064AADD37CB748367205EA /* Colors.swift in Sources */,
+				336E9F0233DD0E1000EFB0D5 /* ConsentAndRecordingViews.swift in Sources */,
+				8CC9DE1FD12B6C8D161957BA /* ContentView.swift in Sources */,
+				DB190D2AEEF627611FEA44D3 /* DebugEvalView.swift in Sources */,
+				F6123CA24D5EDC13702C237D /* DeskView.swift in Sources */,
+				C1761A5A88C387AAD3FC942E /* EaseAppIntents.swift in Sources */,
+				0DCDDFB4D23EEE815F0A30DE /* EaseButtonStyles.swift in Sources */,
+				3FCCC5FB2C542B1E7E664298 /* EaseCard.swift in Sources */,
+				0BBA654CF15C272BE4EB0FA7 /* EaseHaptics.swift in Sources */,
+				2E4FE75A5C726DB6430D60BF /* EaseRecordingAttributes.swift in Sources */,
+				18DBD02D8C624CD2E7442332 /* EventKitService.swift in Sources */,
+				7B215A93117754F5AD01CF5F /* GroupOverviewView.swift in Sources */,
+				28AE3B4B0E3A26B35370764C /* IconTile.swift in Sources */,
+				076B436C1665BCCF83762EC6 /* IssueTrackerService.swift in Sources */,
+				E6EBCD062E44B3F7AE5D1514 /* LaunchSplashView.swift in Sources */,
+				A71EC0ABF5810F23B5AC1174 /* LiveActivityManager.swift in Sources */,
+				9677D2804587B9D2252C51C3 /* MeetingMoMView.swift in Sources */,
+				C5C9D07949DC3DFBB3F4089D /* MeetingNotesAttachmentsSection.swift in Sources */,
+				BFD1CBE30CE3BD09E423F9F8 /* MeetingStoreActions.swift in Sources */,
+				5AF97B5B6DC2AD3806FB0BF3 /* MeetingsView.swift in Sources */,
+				79AB9D9B68E8D3BC9D500D6B /* MeetreeMascotView.swift in Sources */,
+				F4E034BB1780F774E4EF614D /* MemoryCoordinator.swift in Sources */,
+				C5728FB9064D62E68483FD09 /* Models.swift in Sources */,
+				4E52DEFC25AE12230A1D34BA /* MyApp.swift in Sources */,
+				BAC243648273F7632C1942DE /* NewMeetingSheet.swift in Sources */,
+				A3A6C72CA21D62903F3F25B8 /* OnDeviceSpeechService.swift in Sources */,
+				C748E95E4392A5349ABC0B41 /* OnboardingView.swift in Sources */,
+				13B07C9A0C5145730F07EB3E /* PDFExportService.swift in Sources */,
+				4BEBB273870344DD9AC61B22 /* ProfileView.swift in Sources */,
+				F0A4DEF78BF19C5F6A0112D1 /* SectionLabel.swift in Sources */,
+				8190B0DA316952481F907384 /* SecurityServices.swift in Sources */,
+				4017BBFF3269AC2003A0CB50 /* Services.swift in Sources */,
+				EFE52A39E1FAAE9B341C6B10 /* SettingsView.swift in Sources */,
+				E453AF9A80C172441DFC9117 /* ShareSheetView.swift in Sources */,
+				5BC7D3906AD5C974C4152E70 /* SharedLinksView.swift in Sources */,
+				6C172FF653A3F0209A9A069F /* SpeakerLabellingSheet.swift in Sources */,
+				036A044533576B28F46FAD8F /* SpeechBriefPlayerView.swift in Sources */,
+				E481CBD69FF1CD609C28B0A7 /* StatusChip.swift in Sources */,
+				D8F32CD7213ECEF3CEEF5E1F /* ThreadDeckCardView.swift in Sources */,
+				B6D4C980849905A56743EF35 /* Tokens.swift in Sources */,
+				849A2133C41F0796D4ADA4AF /* UpNextCardView.swift in Sources */,
+				A1563564D8C7231E2ED954A0 /* WatchRemoteView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A3BF7F9BAA2815DFE7126D9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				279D4BE7AB128C1D84624935 /* Meetree_0Tests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCC9BBB6C14EB42E1FF41A30 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				62F62CD6F230340C5F408EBD /* EaseRecordingAttributes.swift in Sources */,
+				617B459817A961F1AF3C960A /* EaseWidgetExtensionBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5C4E71A81940ABBC140A3FF7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 0C9A5D3B6401036DCB17A512 /* Meetree_0 */;
+			targetProxy = BDF6303EB05216E89F944A90 /* PBXContainerItemProxy */;
+		};
+		C44BB3E37613DAEC70F4388B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 90ADFCE804400524FA886647 /* Meetree_0WidgetExtension */;
+			targetProxy = 938167EDAD631CC4D7D78933 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		20ED638133995D94B6F368B6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Meetree_0/Info-Debug.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashishkumarsharma.meetree;
+				PRODUCT_NAME = Meetree_0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG DEV_FREE_TEAM";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3B9B41FF293F392DCF9687B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ashishkumarsharma.Meetree-0Tests";
+				SDKROOT = iphoneos;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Meetree_0.app/Meetree_0";
+			};
+			name = Release;
+		};
+		67C7C8AF3CA77A73A7499C48 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = EaseWidgetExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashishkumarsharma.meetree.widgets;
+				PRODUCT_NAME = Meetree_0WidgetExtension;
+				SDKROOT = iphoneos;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		7928A08335982E9B0C8EC8B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Meetree_0/Info-Release.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashishkumarsharma.meetree;
+				PRODUCT_NAME = Meetree_0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEV_FREE_TEAM;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		91F58A5303C8871C04114CAD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = EaseWidgetExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ashishkumarsharma.meetree.widgets;
+				PRODUCT_NAME = Meetree_0WidgetExtension;
+				SDKROOT = iphoneos;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		E64134E0F1E206B08F8EAD5C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = DZ2RLD3VL4;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		EEDE74BAFB01FBD8033A5A17 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = DZ2RLD3VL4;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FAF8464F30F21393EDA61790 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ashishkumarsharma.Meetree-0Tests";
+				SDKROOT = iphoneos;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Meetree_0.app/Meetree_0";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		10AFE5A8EC16F0864FD3D1F3 /* Build configuration list for PBXProject "Meetree_0" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EEDE74BAFB01FBD8033A5A17 /* Debug */,
+				E64134E0F1E206B08F8EAD5C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1D8A2AF00F1C519CC8EA8B26 /* Build configuration list for PBXNativeTarget "Meetree_0" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20ED638133995D94B6F368B6 /* Debug */,
+				7928A08335982E9B0C8EC8B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9736E568B9E750FFF099E3D2 /* Build configuration list for PBXNativeTarget "Meetree_0WidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				67C7C8AF3CA77A73A7499C48 /* Debug */,
+				91F58A5303C8871C04114CAD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A9FCC3D57FDFE1278CCD4106 /* Build configuration list for PBXNativeTarget "Meetree_0Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FAF8464F30F21393EDA61790 /* Debug */,
+				3B9B41FF293F392DCF9687B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C645DD03F4E6033612DE5C92 /* Project object */;
+}

@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+.venv/
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+
+# Databases & local uploads
+*.db
+*.sqlite3
+backend/ease*.db*
+backend/uploads*/
+backend/shared_icloud_drive/
+
+# Environment secrets
+.env
+backend/.env
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Xcode
+xcuserdata/
+build_sim/
+*.bak
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.xcuserstate
+project.xcworkspace/xcuserdata/
